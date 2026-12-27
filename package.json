@@ -1,0 +1,25 @@
+{
+  "name": "rest-graphql-comparison",
+  "version": "1.0.0",
+  "description": "Learning REST API vs GraphQL using Node.js, Express and Apollo Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "REST",
+    "GraphQL",
+    "Node.js",
+    "Express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@apollo/server": "^6.0.1",
+    "@as-integrations/express4": "^2.0.0",
+    "express": "^4.22.3",
+    "graphql": "^17.1.0"
+  }
+}
